@@ -1,0 +1,10 @@
+# Simple Python program
+
+def greet(name):
+    print("Hello, " + name + "! Welcome to Python.")
+
+# Take input from user
+user_name = input("Enter your name: ")
+
+# Call the function
+greet(user_name)
